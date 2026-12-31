@@ -1,5 +1,7 @@
 # climate-malaria-early-warning
 
+[![tests](https://github.com/moseskizito/climate-malaria-early-warning/actions/workflows/tests.yml/badge.svg)](https://github.com/moseskizito/climate-malaria-early-warning/actions/workflows/tests.yml)
+
 **A climate-informed early-warning system that forecasts malaria upsurges in Ugandan districts one month ahead — from gridded rainfall and temperature to standards-compliant alerts.**
 
 Rainfall creates mosquito breeding sites and temperature controls parasite development, so malaria cases rise a few weeks after wet, warm months. This repository builds the full operational chain:
